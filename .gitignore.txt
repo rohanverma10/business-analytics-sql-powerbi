@@ -1,0 +1,19 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Power BI temporary / backup files
+*.pbix.tmp
+*.pbit.tmp
+
+# SQL editor temp files
+*.bak
+*.log
+
+# Editor folders
+.vscode/
+.idea/
+
+# Python cache (if added later)
+__pycache__/
+.ipynb_checkpoints/
